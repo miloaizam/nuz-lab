@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+coverage
+next-env.d.ts
+# Lo escribe pnpm, no prettier.
+pnpm-lock.yaml
+# La documentación se escribe a mano: prettier reflowea tablas y listas.
+*.md

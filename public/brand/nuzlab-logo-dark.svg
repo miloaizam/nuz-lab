@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 48" width="208" height="48" role="img" aria-label="NuzLAB" shape-rendering="crispEdges">
+  <title>NuzLAB</title>
+  <!-- Ícono: lápida con pasto -->
+  <g transform="translate(0 4.5) scale(3)">
+    <path fill="#E8EDDF" d="M5 1h6v1h-6zM4 2h8v1h-8zM3 3h10v1h-10zM3 4h10v1h-10zM3 5h2v1h-2zM11 5h2v1h-2zM3 6h10v1h-10zM3 7h2v1h-2zM11 7h2v1h-2zM3 8h10v1h-10zM3 9h3v1h-3zM10 9h3v1h-3zM3 10h10v1h-10zM3 11h1v1h-1zM6 11h4v1h-4zM12 11h1v1h-1z"/>
+    <path fill="#A3E635" d="M1 11h2v1h-2zM4 11h2v1h-2zM10 11h2v1h-2zM13 11h2v1h-2zM0 12h16v1h-16z"/>
+  </g>
+  <!-- Wordmark: NUZLAB -->
+  <g transform="translate(62 10) scale(4)">
+    <path fill="#E8EDDF" d="M0 0h1v1h-1zM4 0h1v1h-1zM0 1h2v1h-2zM4 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM3 5h2v1h-2zM0 6h1v1h-1zM4 6h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM7 6h3v1h-3zM12 0h5v1h-5zM16 1h1v1h-1zM15 2h1v1h-1zM14 3h1v1h-1zM13 4h1v1h-1zM12 5h1v1h-1zM12 6h5v1h-5z"/>
+  </g>
+  <g transform="translate(134 10) scale(4)">
+    <path fill="#A3E635" d="M0 0h1v1h-1zM0 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM0 4h1v1h-1zM0 5h1v1h-1zM0 6h5v1h-5zM7 0h3v1h-3zM6 1h1v1h-1zM10 1h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM6 3h5v1h-5zM6 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM12 0h4v1h-4zM12 1h1v1h-1zM16 1h1v1h-1zM12 2h1v1h-1zM16 2h1v1h-1zM12 3h4v1h-4zM12 4h1v1h-1zM16 4h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM12 6h4v1h-4z"/>
+  </g>
+</svg>

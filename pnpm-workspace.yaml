@@ -1,0 +1,19 @@
+# Ajustes de pnpm. No hay workspace: pnpm 11 lee aquí la configuración del
+# proyecto (el campo "pnpm" de package.json ya no se lee).
+#
+# pnpm no deja que una dependencia corra su script de instalación sin permiso
+# explícito. Cada entrada de `allowBuilds` es una decisión revisada (ver
+# CLAUDE.md, «Dependencias»):
+#
+# - sharp: optimizador de imágenes de Next. Su binario llega como dependencia
+#   opcional por plataforma; el script de build no hace falta.
+# - unrs-resolver: resolvedor nativo de eslint-config-next. Su postinstall solo
+#   baja el binario si falta, y ya llega como dependencia opcional.
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+
+# No instalar versiones publicadas hace menos de un día (en minutos). Los
+# paquetes secuestrados suelen detectarse y retirarse en horas; este margen
+# evita que un `pnpm update` se los traiga justo en ese rato.
+minimumReleaseAge: 1440

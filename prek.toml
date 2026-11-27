@@ -1,0 +1,40 @@
+# Hooks de git con prek (https://prek.j178.dev), el reemplazo en Rust de
+# pre-commit. Llega como devDependency (@j178/prek): no hace falta Python.
+# Se instalan solos con `pnpm install` (scripts/install-hooks.mjs).
+#
+# Correr todo a mano:  pnpm hooks   (= prek run --all-files)
+#
+# prek guarda aparte lo que no está en el stage antes de correr, así que se
+# revisa exactamente lo que va a entrar en el commit.
+#:schema https://www.schemastore.org/prek.json
+
+# Higiene general. Los hooks `builtin` vienen dentro de prek: sin red ni
+# entornos que preparar.
+[[repos]]
+repo = "builtin"
+hooks = [
+    { id = "check-merge-conflict" },
+    { id = "check-case-conflict" },
+    { id = "check-json" },
+    { id = "check-yaml" },
+    { id = "check-toml" },
+    { id = "detect-private-key" },
+    { id = "end-of-file-fixer" },
+    { id = "trailing-whitespace", args = ["--markdown-linebreak-ext=md"] },
+    { id = "mixed-line-ending", args = ["--fix=lf"] },
+    # Un archivo grande que se cuela suele ser una imagen sin optimizar.
+    { id = "check-added-large-files", args = ["--maxkb=1024"] },
+]
+
+# Lo del proyecto: los mismos scripts de package.json, sin duplicar su
+# configuración aquí.
+[[repos]]
+repo = "local"
+hooks = [
+    { id = "prettier", name = "formato (prettier)", entry = "pnpm exec prettier --check --ignore-unknown", language = "system", types = ["text"] },
+    { id = "eslint", name = "lint (eslint)", entry = "pnpm exec eslint --no-warn-ignored --max-warnings=0", language = "system", files = '\.(ts|tsx|mts|js|mjs)$' },
+    # Tipos y tests miran el proyecto entero: un cambio en un archivo rompe a
+    # otro que no se tocó. Por eso no reciben la lista de archivos.
+    { id = "typecheck", name = "tipos (next typegen + tsc)", entry = "pnpm run typecheck", language = "system", pass_filenames = false, files = '^(.*\.(ts|tsx|mts|js|mjs)|tsconfig\.json|package\.json)$' },
+    { id = "tests", name = "tests (vitest)", entry = "pnpm run test", language = "system", pass_filenames = false, files = '^(src/.*|vitest\.config\.mts|package\.json)$' },
+]
